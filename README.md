@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Soumyadeep Bhadra 👋
 
-<!--
-**Mickey-11-sys/Mickey-11-sys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MSc Statistics student at Presidency University, Kolkata, looking for entry-level Data Science and ML roles.
 
-Here are some ideas to get you started:
+## 🚀 Featured project
+**[RUPSHA](https://github.com/Mickey-11-sys/rupsha-ai)**: a personal agentic AI companion with persistent memory and tool use, built with Python, Groq, Gradio and SQLite. I planned the architecture and used AI tools to help implement it.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📊 Data science work (internship at Fox Trading, via 1stop.ai)
+- **Heart failure prediction:** compared SVM, logistic regression and a neural network, about 78% accuracy with 5-fold cross-validation
+- **SMS spam classification:** 97% accuracy using TF-IDF and logistic regression
+- **Loan default analysis:** data cleaning and exploratory analysis of default risk
+
+## 🛠️ Skills
+**Languages:** Python, SQL, R
+**Data and ML:** Pandas, NumPy, Scikit-learn, TensorFlow/Keras
+**Visualisation:** Matplotlib, Seaborn, ggplot
+
+## 📫 Contact
+[LinkedIn](https://linkedin.com/in/soumyadeep-bhadra-3a5b392b1) · bhadrasoumyadeep44@gmail.com
